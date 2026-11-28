@@ -1,0 +1,2 @@
+const form=document.querySelector('#bookingForm');
+form?.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const name=d.get('name'),date=d.get('date'),type=d.get('type'),place=d.get('place'),msg=`Hi Shots N Talks, I'm ${name}. I'm planning a ${type}${date?' on '+date:''}${place?' in '+place:''}. I'd love to know your availability and packages.`;window.open(`https://wa.me/919853217404?text=${encodeURIComponent(msg)}`,'_blank')});
